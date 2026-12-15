@@ -2,13 +2,12 @@ import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Menu, X, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import bwlLogo from "@/assets/bwl-logo.png";
+import bwlLogo from "@/assets/bwl-concrete-emblem.png.asset.json";
 
 const navLinks = [
   { name: "Home", path: "/" },
   { name: "About", path: "/about" },
   { name: "Products", path: "/products" },
-  { name: "Projects", path: "/projects" },
   { name: "Contact", path: "/contact" },
 ];
 
@@ -24,7 +23,7 @@ export function Navbar() {
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-3 group">
-            <img src={bwlLogo} alt="BWL Precast Construction" className="h-14 w-auto" />
+            <img src={bwlLogo.url} alt="BWL Precast Construction" className="h-14 w-14 object-contain" />
           </Link>
 
           {/* Desktop Navigation */}

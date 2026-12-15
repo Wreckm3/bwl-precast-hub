@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { Phone, Mail, MapPin, Clock, MessageCircle } from "lucide-react";
-import bwlLogo from "@/assets/bwl-logo.png";
+import bwlLogo from "@/assets/bwl-concrete-emblem.png.asset.json";
 
 export function Footer() {
   return (
@@ -10,7 +10,9 @@ export function Footer() {
           {/* Company Info */}
           <div className="space-y-6">
             <Link to="/" className="inline-block">
-              <img src={bwlLogo} alt="BWL Precast Construction" className="h-16 w-auto brightness-150" />
+              <span className="inline-flex h-20 w-20 items-center justify-center rounded-md bg-white p-1.5">
+                <img src={bwlLogo.url} alt="BWL Precast Construction" className="h-full w-full object-contain" />
+              </span>
             </Link>
             <p className="text-primary-foreground/80 leading-relaxed">
               Delivering premium precast concrete solutions with precision engineering and unmatched durability.
@@ -33,7 +35,6 @@ export function Footer() {
                 { name: "Home", path: "/" },
                 { name: "About Us", path: "/about" },
                 { name: "Products", path: "/products" },
-                { name: "Projects", path: "/projects" },
                 { name: "Contact", path: "/contact" },
               ].map((link) => (
                 <li key={link.path}>
