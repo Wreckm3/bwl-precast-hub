@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
 import { Phone, Mail, MapPin, Clock, MessageCircle } from "lucide-react";
-import bwlLogo from "@/assets/bwl-concrete-emblem.png.asset.json";
 
 export function Footer() {
   return (
@@ -11,7 +10,7 @@ export function Footer() {
           <div className="space-y-6">
             <Link to="/" className="inline-block">
               <span className="inline-flex h-20 w-20 items-center justify-center rounded-md bg-white p-1.5">
-                <img src={bwlLogo.url} alt="BWL Precast Construction" className="h-full w-full object-contain" />
+                <img src="/bwl-concrete-emblem.png" alt="BWL Precast Construction" className="h-full w-full object-contain" />
               </span>
             </Link>
             <p className="text-primary-foreground/80 leading-relaxed">
